@@ -30,7 +30,7 @@ The Rust server, web interface, and MQTT broker ship in one binary. The Docker i
 | --- | --- |
 | <picture><source media="(prefers-color-scheme: dark)" srcset="assets/light-dark.png"><img src="assets/light-light.png" alt="Brightness and color temperature of a ceiling light"></picture> | <picture><source media="(prefers-color-scheme: dark)" srcset="assets/automation-dark.png"><img src="assets/automation-light.png" alt="An automation that sends a reminder when a window stays open"></picture> |
 
-Press <kbd>Ctrl</kbd> <kbd>K</kbd> (<kbd>Cmd</kbd> <kbd>K</kbd> on a Mac) to find a device or room from anywhere. Adding `?kiosk` to the address opens the wall panel view for a tablet.
+Use **Edit** on Home to move rooms and favorite devices directly on the dashboard. Press <kbd>Ctrl</kbd> <kbd>K</kbd> (<kbd>Cmd</kbd> <kbd>K</kbd> on a Mac) to find a device or room from anywhere. Adding `?kiosk` to the address opens the wall panel view for a tablet.
 
 <h2><picture><source media="(prefers-color-scheme: dark)" srcset="assets/heading-demo-dark.svg"><img height="36" src="assets/heading-demo-light.svg" alt="Try the demo home"></picture></h2>
 
@@ -61,8 +61,14 @@ Then open http://localhost:8123 and create the first account. To set up a real h
 | [Bambu Lab](https://github.com/Hydrogen-SmartHome/hydrogen-addons/tree/main/addons/bambulab) | Add-on | Print progress, time remaining and temperatures |
 | [Jellyfin](https://github.com/Hydrogen-SmartHome/hydrogen-addons/blob/main/shared/README.md#jellyfin) | Add-on | Remote playback controls |
 | [Audiobookshelf](https://github.com/Hydrogen-SmartHome/hydrogen-addons/blob/main/shared/README.md#audiobookshelf) | Add-on | Latest unfinished audiobook and listening progress |
+| [PS4, Wii U and Samsung TV](https://github.com/Hydrogen-SmartHome/hydrogen-home/blob/main/docs/remotes.md) | Add-ons | Game status and living room controls |
+| [Sigenergy](https://github.com/Hydrogen-SmartHome/hydrogen-home/blob/main/docs/sigenergy.md) | Native add-on | Solar production, grid flow and battery charge |
+| [COSORI](https://github.com/Hydrogen-SmartHome/hydrogen-home/blob/main/docs/vesync.md) | VeSync | Cooking timers and ready alerts |
 
-Install add-ons from the dashboard under **Settings > Add-on marketplace**.
+Install add-ons from the dashboard under **Settings > Add-ons > Browse**.
+
+<details>
+<summary><strong>Explore automation examples, architecture, memory targets and SDKs</strong></summary>
 
 <h2><picture><source media="(prefers-color-scheme: dark)" srcset="assets/heading-automations-dark.svg"><img height="36" src="assets/heading-automations-light.svg" alt="Automations"></picture></h2>
 
@@ -114,7 +120,7 @@ end
 
 <h2><picture><source media="(prefers-color-scheme: dark)" srcset="assets/heading-architecture-dark.svg"><img height="36" src="assets/heading-architecture-light.svg" alt="How it fits together"></picture></h2>
 
-Integrations run as separate processes, so one that crashes can't take the server down.
+SDK integrations run as separate processes, so one that crashes can't take the server down.
 
 ```mermaid
 flowchart LR
@@ -185,6 +191,8 @@ h2.run_forever()
 | An installable add-on | The [add-on template](https://github.com/Hydrogen-SmartHome/hydrogen-addon-template) |
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark.svg"><img width="100%" src="assets/divider-light.svg" alt=""></picture>
+
+</details>
 
 <h2><picture><source media="(prefers-color-scheme: dark)" srcset="assets/heading-projects-dark.svg"><img height="36" src="assets/heading-projects-light.svg" alt="Explore the projects"></picture></h2>
 
