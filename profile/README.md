@@ -19,7 +19,7 @@ Hydrogen brings your devices into one dashboard. Check which windows are open, t
 
 The Rust server, web interface, and MQTT broker ship in one binary. The Docker image can be built for the Raspberry Pi 4 and Zero 2 W.
 
-<h2><img height="36" src="assets/heading-dashboard.svg" alt="Dashboard"></h2>
+<h2><picture><source media="(prefers-color-scheme: dark)" srcset="assets/heading-dashboard-dark.svg"><img height="36" src="assets/heading-dashboard-light.svg" alt="Dashboard"></picture></h2>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/home-dark.png">
@@ -32,7 +32,7 @@ The Rust server, web interface, and MQTT broker ship in one binary. The Docker i
 
 Press <kbd>Ctrl</kbd> <kbd>K</kbd> (<kbd>Cmd</kbd> <kbd>K</kbd> on a Mac) to find a device or room from anywhere. Adding `?kiosk` to the address opens the wall panel view for a tablet.
 
-<h2><img height="36" src="assets/heading-demo.svg" alt="Try the demo home"></h2>
+<h2><picture><source media="(prefers-color-scheme: dark)" srcset="assets/heading-demo-dark.svg"><img height="36" src="assets/heading-demo-light.svg" alt="Try the demo home"></picture></h2>
 
 The screenshots above show the demo home, a set of virtual rooms and devices you can explore before connecting your own. With Git, stable Rust, Node.js 22 and pnpm installed:
 
@@ -48,9 +48,9 @@ Then open http://localhost:8123 and create the first account. To set up a real h
 > [!NOTE]
 > Hydrogen is at version 0.1.0 and has no prebuilt downloads yet, so the first build compiles everything from source.
 
-<img width="100%" src="assets/divider.svg" alt="">
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark.svg"><img width="100%" src="assets/divider-light.svg" alt=""></picture>
 
-<h2><img height="36" src="assets/heading-connect.svg" alt="Connect your home"></h2>
+<h2><picture><source media="(prefers-color-scheme: dark)" srcset="assets/heading-connect-dark.svg"><img height="36" src="assets/heading-connect-light.svg" alt="Connect your home"></picture></h2>
 
 | Device or service | Connects through | What you get |
 | --- | --- | --- |
@@ -64,7 +64,7 @@ Then open http://localhost:8123 and create the first account. To set up a real h
 
 Install add-ons from the dashboard under **Settings > Add-on marketplace**.
 
-<h2><img height="36" src="assets/heading-automations.svg" alt="Automations"></h2>
+<h2><picture><source media="(prefers-color-scheme: dark)" srcset="assets/heading-automations-dark.svg"><img height="36" src="assets/heading-automations-light.svg" alt="Automations"></picture></h2>
 
 Build an automation in the visual editor or write it as JSON. Both edit the same automation, so you can switch between them at any time. This one lights the hallway after sunset and turns the light off five minutes after the last motion:
 
@@ -110,9 +110,9 @@ end
 
 </details>
 
-<img width="100%" src="assets/divider.svg" alt="">
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark.svg"><img width="100%" src="assets/divider-light.svg" alt=""></picture>
 
-<h2><img height="36" src="assets/heading-architecture.svg" alt="How it fits together"></h2>
+<h2><picture><source media="(prefers-color-scheme: dark)" srcset="assets/heading-architecture-dark.svg"><img height="36" src="assets/heading-architecture-light.svg" alt="How it fits together"></picture></h2>
 
 Integrations run as separate processes, so one that crashes can't take the server down.
 
@@ -144,7 +144,7 @@ flowchart LR
 
 Sensor history stays on your server too: raw values for 7 days, 5-minute averages for 90 days, and hourly averages with no time limit.
 
-<h2><img height="36" src="assets/heading-footprint.svg" alt="Footprint"></h2>
+<h2><picture><source media="(prefers-color-scheme: dark)" srcset="assets/heading-footprint-dark.svg"><img height="36" src="assets/heading-footprint-light.svg" alt="Footprint"></picture></h2>
 
 | | Measured | CI limit |
 | --- | ---: | ---: |
@@ -155,7 +155,7 @@ Sensor history stays on your server too: raw values for 7 days, 5-minute average
 
 <sub>Demo home on an x86_64 GitHub runner, from the <a href="https://github.com/Hydrogen-SmartHome/hydrogen-home/actions/runs/50017871056">CI run of 17 December 2026</a>. The build fails when a limit is exceeded. Run <a href="https://github.com/Hydrogen-SmartHome/hydrogen-home/blob/main/scripts/bench.sh"><code>scripts/bench.sh</code></a> to measure your own machine.</sub>
 
-<h2><img height="36" src="assets/heading-build.svg" alt="Build on it"></h2>
+<h2><picture><source media="(prefers-color-scheme: dark)" srcset="assets/heading-build-dark.svg"><img height="36" src="assets/heading-build-light.svg" alt="Build on it"></picture></h2>
 
 An integration announces its devices and answers commands. With the [Python SDK](https://github.com/Hydrogen-SmartHome/hydrogen-home/tree/main/sdk/python), a virtual smart plug looks like this:
 
@@ -184,9 +184,9 @@ h2.run_forever()
 | A script or your own dashboard | REST, described by the [OpenAPI file](https://github.com/Hydrogen-SmartHome/hydrogen-home/blob/main/docs/openapi.json), and the [WebSocket API](https://github.com/Hydrogen-SmartHome/hydrogen-docs/blob/main/reference/websocket.md) for live changes |
 | An installable add-on | The [add-on template](https://github.com/Hydrogen-SmartHome/hydrogen-addon-template) |
 
-<img width="100%" src="assets/divider.svg" alt="">
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark.svg"><img width="100%" src="assets/divider-light.svg" alt=""></picture>
 
-<h2><img height="36" src="assets/heading-projects.svg" alt="Explore the projects"></h2>
+<h2><picture><source media="(prefers-color-scheme: dark)" srcset="assets/heading-projects-dark.svg"><img height="36" src="assets/heading-projects-light.svg" alt="Explore the projects"></picture></h2>
 
 | Repository | What you'll find |
 | --- | --- |
@@ -195,7 +195,7 @@ h2.run_forever()
 | [hydrogen-addons](https://github.com/Hydrogen-SmartHome/hydrogen-addons) | Official add-ons and instructions for contributing a package |
 | [hydrogen-addon-template](https://github.com/Hydrogen-SmartHome/hydrogen-addon-template) | A working Python example with settings fields and tests |
 
-<h2><img height="36" src="assets/heading-contribute.svg" alt="Contribute"></h2>
+<h2><picture><source media="(prefers-color-scheme: dark)" srcset="assets/heading-contribute-dark.svg"><img height="36" src="assets/heading-contribute-light.svg" alt="Contribute"></picture></h2>
 
 Building an integration? [Start from the template](https://github.com/Hydrogen-SmartHome/hydrogen-addon-template/generate) and follow the [developer guide](https://github.com/Hydrogen-SmartHome/hydrogen-docs/blob/main/development.md). For bugs or feature requests, open an issue in the repository that owns the feature.
 
